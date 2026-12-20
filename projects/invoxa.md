@@ -2,7 +2,8 @@
 title: "Invoxa - Quotation and Billing App"
 slug: invoxa
 description: "Quotations and bills for a small Indian shop, with per-item GST, financial-year numbering and A4 printing."
-category: Full-Stack
+category: Product
+role: "Solo, independent product"
 status: In Progress
 date: "Sep 2026 - Present"
 technologies:
@@ -20,11 +21,13 @@ features:
   - Printed A4 quotation with a GST breakdown by rate, through the browser's print dialog
   - Money math in paise so totals never drift, covered by unit tests
 links: []
-order: 4
-hidden: false
+order: 2
+hidden: true
 ---
 
 Invoxa is a quotation and billing tool for one small business in India. The shop owner keeps customers and products, writes quotations, and prints them on A4 with their own letterhead. It is deliberately not an accounting system: no ledgers, no payment tracking, and no full GST invoice compliance.
+
+I'm building it on my own, from deciding what stays out of scope to the calculations and the interface.
 
 The interface, quotation workflow and calculations are built and tested against sample data. The PostgreSQL schema is designed and documented, and connecting it with Drizzle on Neon is the next step, followed by invoices.
 
@@ -45,15 +48,7 @@ flowchart LR
 - A quotation stores a snapshot of the customer and of each product as they were when it was written, so editing or deleting a customer or product never changes an old quotation.
 - The quotation list opens on the current financial year and can switch to earlier years, all years or custom dates. It searches by number or customer, filters to valid or expired quotations, sorts by date or amount, shows the count and total quoted, and keeps its filters when you open a quotation and go back.
 - Printing uses one print stylesheet and the browser's own dialog for both paper and Save as PDF, so there is no PDF library. The page carries only the shop's letterhead, with no Invoxa branding.
-
-## Key Highlights
-
-- Per-item GST with a rate-wise breakdown on the printed quotation
-- Financial-year quotation numbering that never reuses a number
-- Paise-exact money math with unit tests for rounding edge cases
-- Snapshots keep old quotations correct after customers or products change
-- "Bill book" design with ruled lines, indigo ink on warm paper, and Indian number and date formats
-- Public pages are indexed, while the app, sign-in and settings are hidden from search engines
+- The interface is styled like a bill book, with ruled lines, indigo ink on warm paper, and Indian number and date formats.
 
 ## Tech Stack
 

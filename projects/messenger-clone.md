@@ -2,7 +2,8 @@
 title: "Messenger Clone - Real-Time Chat App"
 slug: messenger-clone
 description: "Real-time one-on-one and group chat with image messages and live read receipts."
-category: Full-Stack
+category: Early work
+role: "Solo, learning project"
 status: Completed
 date: "May - Jul 2023"
 technologies:
@@ -28,10 +29,10 @@ links:
     label: Code
     url: https://github.com/harsh6575/messanger-clone-next
 order: 8
-hidden: false
+hidden: true
 ---
 
-A real-time chat app covering one-on-one and group conversations, image messages, and read receipts, built on a Next.js and Prisma stack mainly to get real-time architecture under my fingers.
+A Messenger clone I built in 2023 to learn how real-time apps work. It has one-on-one and group conversations, image messages, read receipts and online status.
 
 ## How It Works
 
@@ -40,15 +41,6 @@ A real-time chat app covering one-on-one and group conversations, image messages
 - Pusher pushes new messages and seen-status updates to every connected client, so conversations stay live without polling the server.
 - A message can carry an image uploaded through Cloudinary, either alongside its text or on its own.
 - Each message keeps a list of who has seen it, which is what drives the read receipts in the UI.
-
-## Key Highlights
-
-- One-on-one and group conversations
-- Real-time message delivery via Pusher, no polling
-- Read receipts showing who has seen a message
-- Image messages with Cloudinary upload
-- Online/offline presence indicators
-- Multi-provider authentication - GitHub, Google, and email/password
 
 ## Tech Stack
 

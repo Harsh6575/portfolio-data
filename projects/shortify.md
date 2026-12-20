@@ -3,6 +3,7 @@ title: "Shortify - URL Shortener"
 slug: shortify
 description: "A URL shortener where the same long URL always gets the same short link."
 category: Backend
+role: "Solo, backend learning project"
 status: Completed
 date: "Nov 2025 - May 2026"
 technologies:
@@ -24,11 +25,11 @@ links:
   - type: github
     label: View Source
     url: https://github.com/harsh6575/shortify
-order: 5
+order: 6
 hidden: false
 ---
 
-Shortify started as a way to practice backend design beyond basic CRUD, so most of the interesting work happens in how short IDs are generated and how redirects are served.
+I built Shortify on my own while learning backend development after leaving Algo Acharya. It started as a way to practice backend design beyond basic CRUD, so most of the interesting work happens in how short IDs are generated and how redirects are served.
 
 ## How It Works
 
@@ -59,16 +60,6 @@ flowchart LR
 - Database calls run through Motor, MongoDB's async driver, so the FastAPI service handles concurrent redirects without blocking.
 - The API exposes two endpoints, shorten and redirect, documented automatically through FastAPI's Swagger/OpenAPI support, and Docker Compose runs MongoDB and Redis locally.
 - The first version (Nov 2025) used PostgreSQL with SQLAlchemy and had delete and recent-URL endpoints plus a Locust load test. The May 2026 rewrite moved to a MongoDB-first design focused on the shorten and redirect path.
-
-## Key Highlights
-
-- Deterministic short IDs from a SHA-256 hash encoded in Base62
-- Collision handling by salting and re-hashing, with no central counter
-- Same long URL always returns the same short link
-- Cache-aside Redis layer in front of MongoDB with a 24-hour TTL
-- Unique index on the short ID enforced in MongoDB
-- Async database access with Motor (MongoDB async driver)
-- Docker Compose setup for MongoDB and Redis
 
 ## Tech Stack
 

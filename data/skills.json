@@ -1,50 +1,30 @@
 {
   "coreStack": [
     {
-      "layer": "Backend",
-      "items": [
-        "Node.js",
-        "Express",
-        "FastAPI",
-        "Django",
-        "BullMQ",
-        "GraphQL"
-      ]
+      "layer": "Frontend",
+      "items": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Zustand"]
     },
     {
-      "layer": "Frontend",
-      "items": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Zustand"
-      ]
+      "layer": "Mobile",
+      "items": ["React Native", "Expo"]
+    },
+    {
+      "layer": "Backend",
+      "items": ["Node.js", "Express", "FastAPI", "Prisma"]
     },
     {
       "layer": "Data",
-      "items": [
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Prisma"
-      ]
+      "items": ["PostgreSQL", "Redis", "MongoDB"]
     },
     {
       "layer": "Infra",
-      "items": [
-        "Docker",
-        "AWS",
-        "Vercel",
-        "n8n"
-      ]
+      "items": ["Docker", "CI/CD", "Vercel"]
     }
   ],
   "skills": [
     {
       "category": "Backend Development",
       "period": "2023 - Present",
-      "description": "Building scalable backend systems, well-structured APIs, and production-ready service architectures.",
       "items": [
         "Node.js",
         "Express",
@@ -59,16 +39,13 @@
         "BullMQ",
         "NextAuth.js",
         "Stripe",
-        "JWT Authentication",
-        "Caching Strategies",
-        "API Design"
+        "JWT Authentication"
       ],
       "priority": true
     },
     {
       "category": "Frontend Development",
       "period": "2022 - Present",
-      "description": "Developing modern, responsive user interfaces and integrating complex backend APIs.",
       "items": [
         "Next.js",
         "React",
@@ -77,14 +54,15 @@
         "Tailwind CSS",
         "shadcn/ui",
         "Zustand",
-        "API Integration"
+        "TanStack Query",
+        "React Native",
+        "Expo"
       ],
       "priority": true
     },
     {
       "category": "Cloud & DevOps",
       "period": "2023 - Present",
-      "description": "Deploying, containerizing, and managing applications on cloud infrastructure.",
       "items": [
         "AWS EC2",
         "AWS S3",
@@ -104,32 +82,12 @@
     {
       "category": "Automation & Integrations",
       "period": "2025 - Present",
-      "description": "Automating business workflows and connecting products with third-party tools and CRMs.",
-      "items": [
-        "n8n Automation",
-        "Zapier",
-        "HubSpot",
-        "Third-party API Integrations"
-      ],
-      "priority": false
-    },
-    {
-      "category": "Database & System Concepts",
-      "period": "2023 - Present",
-      "description": "Designing efficient data models and optimizing database performance.",
-      "items": [
-        "Schema Design",
-        "Query Optimization",
-        "Indexing",
-        "Transactions",
-        "Normalization"
-      ],
+      "items": ["n8n Automation", "Zapier", "HubSpot"],
       "priority": false
     },
     {
       "category": "Python & Market Data Analysis",
       "period": "2023 - Present",
-      "description": "Working with market data to analyze trends, visualize insights, and experiment with trading strategies.",
       "items": [
         "Python",
         "pandas",
@@ -138,7 +96,6 @@
         "Seaborn",
         "yfinance",
         "Jupyter Notebooks",
-        "Data Analysis",
         "Basic Strategy Backtesting"
       ],
       "priority": false
@@ -146,19 +103,12 @@
     {
       "category": "Languages",
       "period": "2022 - Present",
-      "description": "Programming languages used across backend, frontend, and automation projects.",
-      "items": [
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Java",
-        "SQL"
-      ],
+      "items": ["TypeScript", "JavaScript", "Python", "Java", "SQL"],
       "priority": false
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-10-28",
+    "lastUpdated": "2026-12-20",
     "version": "2.0"
   }
 }

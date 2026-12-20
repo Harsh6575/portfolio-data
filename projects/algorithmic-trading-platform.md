@@ -1,50 +1,43 @@
 ---
 title: "Algorithmic Trading Platform"
 slug: algorithmic-trading-platform
-description: "The trading frontend for an Indian equities platform: dashboards, portfolios and strategy backtesting."
-category: FinTech
+description: "The frontend of an algorithmic trading platform for the Indian stock market, built as the only frontend developer at Algo Acharya."
+category: Professional
+role: "Sole frontend developer, Algo Acharya"
 status: Professional Project
 date: "Sep 2023 - May 2025"
 technologies:
   - Next.js
-  - TypeScript
-  - GraphQL
-  - Django
-  - PostgreSQL
   - React
+  - TypeScript
   - Tailwind CSS
   - shadcn/ui
-  - Python
-  - Celery
+  - GraphQL
   - REST APIs
-  - Docker
   - Axios
   - Zustand
 features:
   - Trading dashboard and portfolio views
   - Strategy and backtesting screens
-  - GraphQL-driven data layer
+  - GraphQL queries for each feature
 links: []
-order: 6
+order: 3
 hidden: false
 ---
 
-A trading platform for the Indian equities market, built during my time at a fintech startup that has since closed. I worked primarily on the frontend, with some contributions to the backend.
+Algo Acharya was a fintech startup, since closed, building an algorithmic trading platform for the Indian stock market. It was designed for traders to follow their portfolios and to configure and backtest strategies.
 
-## How It Works
+I was the only frontend developer. I was responsible for the frontend architecture and implementation. A separate backend team built the GraphQL API and the Django and PostgreSQL backend.
 
-- The frontend is a Next.js, React, and TypeScript app, using GraphQL, REST APIs, and Axios for data fetching and Zustand for client state, styled with Tailwind CSS and shadcn/ui.
-- It provides a trading dashboard, portfolio views, and interfaces for configuring and backtesting strategies.
-- I had basic involvement on the backend, which was built with Python, Django, PostgreSQL, Celery, and Docker.
+## What I built
 
-## Key Highlights
-
-- Trading dashboard and portfolio views
-- Strategy and backtesting interfaces
-- GraphQL-driven data layer
+- **The trading dashboard, portfolio views and strategy and backtesting screens**, in Next.js, React and TypeScript, styled with Tailwind CSS and shadcn/ui.
+- **The data layer on the client.** I wrote the GraphQL queries each feature needed, plus REST calls through Axios where the API used them. I worked with the backend team on API contracts and data models.
+- **Client state with Zustand.**
+- **Loading and error states.** Skeleton screens while data loaded, and error handling so a failed request left the screen usable instead of blank.
+- **Tooling and cleanup.** I added ESLint and Prettier, and refactored the dashboard so it loaded faster.
 
 ## Tech Stack
 
 - **Next.js, React, TypeScript & Tailwind CSS** with **shadcn/ui** for the frontend
-- **GraphQL, REST APIs & Axios** for data fetching, **Zustand** for state
-- **Python, Django, PostgreSQL, Celery & Docker** on the backend
+- **GraphQL, REST APIs & Axios** for data fetching, **Zustand** for client state

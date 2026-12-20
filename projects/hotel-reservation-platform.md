@@ -2,7 +2,8 @@
 title: "Hotel Reservation Platform"
 slug: hotel-reservation-platform
 description: "A booking marketplace in the style of Airbnb: host listings, map search and date-range reservations."
-category: Full-Stack
+category: Early work
+role: "Solo, learning project"
 status: Completed
 date: "May - Jun 2023"
 technologies:
@@ -20,39 +21,29 @@ technologies:
 features:
   - Multi-provider authentication - GitHub, Google, and email/password
   - Host workflow for creating listings with Cloudinary image uploads
-  - Advanced search and filtering by category, location, dates, and guests
+  - Search and filtering by category, location, dates, and guests
   - Interactive map-based location search and picker
   - Booking system with date-range reservations and price calculation
   - Favorites and a dedicated trips/reservations dashboard
-  - Responsive design across all devices
+  - Responsive layout
 links:
   - type: github
     label: Code
     url: https://github.com/harsh6575/airbnb-clone
 order: 7
-hidden: false
+hidden: true
 ---
 
-A full-stack hospitality marketplace inspired by Airbnb, covering the full booking experience from browsing listings to confirming a reservation. It's also the project that helped land my previous full-stack role, and the one where a lot of my early full-stack habits took shape.
+An Airbnb clone I built in 2023 to learn full-stack development. It covers the main booking flow, from browsing listings to confirming a reservation.
 
 ## How It Works
 
-- Authentication runs through NextAuth.js with GitHub, Google, and a bcrypt-backed credentials flow, so signing up isn't locked to a single method.
+- Authentication runs through NextAuth.js with GitHub, Google, and a bcrypt-backed credentials flow, so there is more than one way to sign up.
 - Hosts list properties through a multi-step form, and photos go straight to Cloudinary instead of sitting on the application server.
-- Search goes beyond a text box: React-Leaflet renders an interactive map so guests can browse and narrow listings by location.
+- Guests filter listings by category, location, dates and number of guests, and pick a location on a React-Leaflet map.
 - Prisma sits over MongoDB as a type-safe ORM, modeling users, listings, reservations, and linked OAuth accounts as related entities, with reservation pricing derived from the selected date range.
 - Zustand handles the lighter client state, modals and search filters, while Tailwind CSS keeps the UI usable from phone to desktop.
 - Guests can favorite listings and track upcoming and past stays from a dedicated trips page.
-
-## Key Highlights
-
-- Multi-provider authentication - GitHub, Google, and email/password
-- Host workflow for creating listings with Cloudinary image uploads
-- Advanced search and filtering by category, location, dates, and guests
-- Interactive map-based location search and picker
-- Booking system with date-range reservations and price calculation
-- Favorites and a dedicated trips/reservations dashboard
-- Responsive design across all devices
 
 ## Tech Stack
 
